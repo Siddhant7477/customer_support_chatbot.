@@ -37,7 +37,7 @@ async def receive_message(req: Request):
         return {"status": "ignored"}
 
     answer = chain.invoke(text)
-    print("RAG ANSWER:", answer)  # confirms chain actually returns something
+    print("RAG ANSWER:", answer)
     await send_whatsapp(phone_number_id, phone, answer)
 
 async def send_whatsapp(phone_number_id: str, to: str, message: str):
@@ -51,4 +51,4 @@ async def send_whatsapp(phone_number_id: str, to: str, message: str):
     }
     async with httpx.AsyncClient() as client:
         resp = await client.post(url, json=payload, headers=headers)
-        print("SEND STATUS:", resp.status_code, resp.text)  # add this
+        print("SEND STATUS:", resp.status_code, resp.text)
