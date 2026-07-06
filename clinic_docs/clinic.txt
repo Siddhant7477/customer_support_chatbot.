@@ -1,0 +1,45 @@
+CLINIC NAME:Clinic
+
+GREETING = "Welcome, how can we assist you today?"
+
+SERVICES:
+- Teeth Cleaning: ₹800
+- Root Canal Treatment: ₹3500-5000
+- Teeth Whitening: ₹2500
+- Dental Implants: ₹25000
+- Braces/Orthodontics: ₹15000-40000
+- Tooth Extraction: ₹500-1500
+
+CLINIC HOURS:
+
+
+Q: What is the time of the clinic?
+A: We are open Monday to Saturday, 10am to 8pm. Sunday we are closed.
+
+Q: What are the clinic timings?
+A: Clinic is open Monday to Saturday from 10am to 8pm. Closed on Sundays.
+
+LOCATION:
+Pune
+
+CONTACT:
+Phone: [number]
+WhatsApp: [number]
+
+DOCTORS:
+Dr.Ashish  - BDS, MDS - [Specialization]
+[Years of experience]-5+
+
+APPOINTMENT BOOKING:
+Call or WhatsApp us at [number] to book an appointment.
+Walk-ins welcome during clinic hours.
+
+FAQ:
+Q: Do you accept insurance?
+A: Yes, we accept most major dental insurance plans.
+
+Q: How long does a root canal take?
+A: Usually 1-2 sittings of 45-60 minutes each.
+
+Q: Is teeth whitening painful?
+A: No, it is a painless procedure taking about 45 minutes.
